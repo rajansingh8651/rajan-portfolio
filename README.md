@@ -48,6 +48,34 @@ Available management sections:
 - Learning
 - Social Links
 
+## Screenshots
+
+Explore the portfolio website and its Admin Dashboard through the screenshots below.
+
+### 1. Homepage
+
+![Portfolio Homepage](project-screenshots/homepage.png)
+
+### 2. About and Skills
+
+![About and Skills](project-screenshots/about-skills.png)
+
+### 3. Projects
+
+![Projects Section](project-screenshots/projects.png)
+
+### 4. Admin Login
+
+![Admin Login](project-screenshots/admin-login.png)
+
+### 5. Admin Dashboard
+
+![Admin Dashboard](project-screenshots/admin-dashboard.png)
+
+### 6. Admin Dashboard — Content Management
+
+![Admin Dashboard Content Management](project-screenshots/admin-dashboard-content.png)
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -65,6 +93,14 @@ Available management sections:
 
 ```text
 rajan-portfolio/
+│
+├── project-screenshots/
+│   ├── homepage.png
+│   ├── about-skills.png
+│   ├── projects.png
+│   ├── admin-login.png
+│   ├── admin-dashboard.png
+│   └── admin-dashboard-content.png
 │
 ├── public/
 │
